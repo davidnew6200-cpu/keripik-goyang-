@@ -1,6 +1,7 @@
-# Shop data: the database, uploaded payment proofs and backups. Never commit them.
-data/
-backups/
+# Shop data: the database, uploaded payment proofs and backups (top-level folders only; public/assets/data holds the
+# reviews file, which belongs in Git). Never commit them.
+/data/
+/backups/
 *.db
 *.db-shm
 *.db-wal
