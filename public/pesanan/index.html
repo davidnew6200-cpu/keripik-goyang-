@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Status Pesanan | {{store_name}}</title>
+<meta name="description" content="Cek status pesanan Keripik Goyang, lihat petunjuk pembayaran dan nomor resi pengiriman.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="same-origin">
+<meta name="theme-color" content="#8D0907">
+<!--#include head-common-->
+<link rel="stylesheet" href="/assets/css/pages.css">
+</head>
+<body class="page page--order" data-shop="{{shop_state}}">
+<a class="skip-link" href="#konten">Lewati ke konten</a>
+{{{demo_banner}}}
+<!--#include sprite-->
+<!--#include header-->
+
+<main id="konten" class="page__main">
+  <div class="container page__wrap page__wrap--wide">
+    <h1 class="page-title" data-order-title>Status Pesanan</h1>
+    <noscript>
+      <p class="alert alert--warn noscript-note">Halaman ini membutuhkan JavaScript untuk menampilkan pesananmu. Jika ada kendala, hubungi <a href="{{wa_link}}" target="_blank" rel="noopener noreferrer">WhatsApp resmi kami</a>.</p>
+    </noscript>
+    <div id="order" data-order><p class="cart-note">Memuat...</p></div>
+  </div>
+</main>
+
+<!--#include footer-->
+<!--#include shop-ui-->
+<!--#include scripts-->
+<script src="/assets/js/order.js" defer></script>
+</body>
+</html>

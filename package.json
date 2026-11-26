@@ -1,0 +1,17 @@
+{
+  "name": "keripik-goyang-shop",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Keripik Goyang: brand website and e-commerce system (no runtime dependencies)",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "demo": "node --disable-warning=ExperimentalWarning scripts/demo.js",
+    "test": "node --disable-warning=ExperimentalWarning --test --test-concurrency=1 \"tests/*.test.js\"",
+    "test:e2e": "node --disable-warning=ExperimentalWarning --test --test-concurrency=1 tests/e2e/shop.e2e.mjs",
+    "create-admin": "node --disable-warning=ExperimentalWarning server/cli.js create-admin",
+    "set-password": "node --disable-warning=ExperimentalWarning server/cli.js set-password",
+    "backup": "node --disable-warning=ExperimentalWarning server/cli.js backup"
+  }
+}

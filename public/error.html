@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Terjadi kesalahan | {{store_name}}</title>
+<meta name="description" content="Terjadi kesalahan di server. Silakan coba lagi.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#8D0907">
+<!--#include head-common-->
+<link rel="stylesheet" href="/assets/css/pages.css">
+</head>
+<body class="page page--error" data-shop="{{shop_state}}">
+<a class="skip-link" href="#konten">Lewati ke konten</a>
+{{{demo_banner}}}
+<!--#include sprite-->
+<!--#include header-->
+
+<main id="konten" class="page__main">
+  <div class="container page__wrap">
+    <p class="eyebrow">Error 500</p>
+    <h1 class="page-title">Terjadi kesalahan</h1>
+    <p class="page-lead">Maaf, ada masalah di server kami. Pesananmu tidak terpengaruh oleh halaman ini. Silakan muat ulang beberapa saat lagi.</p>
+    <div class="inline-actions">
+      <a class="btn btn--primary" href="">Muat ulang</a>
+      <a class="btn btn--dark" href="/">Ke beranda</a>
+      <a class="btn btn--ghost-dark" href="/pesanan/">Cek pesanan</a>
+    </div>
+    <p class="panel__hint" style="margin-top:1rem">Kode kesalahan untuk kami: <code>[[error_id]]</code></p>
+    <div class="help-card">
+      <div><p>Masih bermasalah?</p><small>Hubungi WhatsApp resmi kami dan sebutkan kode kesalahan di atas.</small></div>
+      <a class="btn btn--wa" href="{{wa_website_link}}" target="_blank" rel="noopener noreferrer"><svg class="icon icon--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg> Laporkan lewat WhatsApp<span class="sr-only"> (buka di tab baru)</span></a>
+    </div>
+  </div>
+</main>
+
+<!--#include footer-->
+<!--#include shop-ui-->
+<!--#include scripts-->
+</body>
+</html>

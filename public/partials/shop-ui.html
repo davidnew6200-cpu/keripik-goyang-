@@ -1,0 +1,18 @@
+<!-- ============ CART DRAWER, TOASTS, WHATSAPP ============ -->
+<div class="cart" data-cart-root data-open="false" inert>
+  <div class="cart__backdrop" data-cart-close aria-hidden="true"></div>
+  <aside class="cart__panel" role="dialog" aria-modal="true" aria-labelledby="cart-title" data-cart-panel>
+    <header class="cart__head">
+      <h2 id="cart-title">Keranjang</h2>
+      <button class="icon-btn" type="button" aria-label="Tutup keranjang" data-cart-close><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </header>
+    <div class="cart__body" data-cart-body aria-live="polite"></div>
+    <footer class="cart__foot" data-cart-foot></footer>
+  </aside>
+</div>
+<div class="toasts" data-toasts role="status" aria-live="polite"></div>
+
+<a class="wa-float" href="{{wa_link}}" target="_blank" rel="noopener noreferrer" data-wa-float aria-label="Chat WhatsApp resmi {{store_name}} (buka di tab baru)">
+  <svg class="icon icon--lg icon--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+  <span class="wa-float__text"><strong>Chat WhatsApp</strong><small>Customer service resmi</small></span>
+</a>

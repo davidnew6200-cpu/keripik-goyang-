@@ -1,0 +1,240 @@
+<!-- ============ ICON & ARTWORK SPRITE ============
+     UI icons inherit colour and stroke from the <svg class="icon"> that uses them.
+     Art symbols (a-*) carry their own colours. -->
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="g-chip" x1=".2" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#FFCB45"/><stop offset=".55" stop-color="#F5941F"/><stop offset="1" stop-color="#E4601A"/>
+    </linearGradient>
+
+    <!-- UI icons -->
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-replay" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.6-5.9M4 4v5h5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.6-4 3.5-6.5 7.5-6.5s6.9 2.5 7.5 6.5"/></symbol>
+
+    <!-- Moment pictograms -->
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5.5A1.5 1.5 0 0 1 4.5 4H10a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H3zM21 5.5A1.5 1.5 0 0 0 19.5 4H14a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h7z"/></symbol>
+    <symbol id="i-gamepad" viewBox="0 0 24 24"><rect x="2.5" y="7" width="19" height="11" rx="5.5"/><path d="M7.5 10.5v4M5.5 12.5h4"/><circle cx="15.5" cy="11.5" r=".6"/><circle cx="18" cy="14" r=".6"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="11" rx="2"/><path d="m3 9 2.2-4.2 14.2-.3M8 4.7 10 9M13.5 4.5 15.5 9"/></symbol>
+    <symbol id="i-friends" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c.4-3.6 2.8-6 6-6s5.6 2.4 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M16.5 14.2c2.6.2 4.2 2.2 4.5 5.3"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></symbol>
+
+    <!-- Platform icons -->
+    <symbol id="i-shopee" viewBox="0 0 24 24">
+      <path d="M3.5 7h17l-1 13.2a2 2 0 0 1-2 1.8h-11a2 2 0 0 1-2-1.8L3.5 7Z" fill="currentColor" stroke="none"/>
+      <path d="M8.5 7a3.5 3.5 0 0 1 7 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M14.3 11.6c-.5-.6-1.3-.9-2.2-.9-1.2 0-2.1.6-2.1 1.6 0 2.1 4.3 1.2 4.3 3.4 0 1-1 1.7-2.3 1.7-1 0-1.9-.4-2.5-1.1" fill="none" stroke="var(--shopee-mark, #EE4D2D)" stroke-width="1.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></symbol>
+    <symbol id="i-tiktok-shop" viewBox="0 0 24 24">
+      <path d="M8.5 7a3.5 3.5 0 0 1 7 0"/><rect x="3.5" y="7" width="17" height="15" rx="2.5"/>
+      <path fill="currentColor" stroke="none" transform="translate(8 10.2) scale(.36)" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/>
+    </symbol>
+
+    <!-- Artwork -->
+    <symbol id="a-sparkle" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0c.9 6.6 4.5 10.2 12 12-7.5 1.8-11.1 5.4-12 12-.9-6.6-4.5-10.2-12-12C7.5 10.2 11.1 6.6 12 0Z"/></symbol>
+    <symbol id="a-chip" viewBox="0 0 100 100">
+      <path d="M50 6c4-2 8 0 10 5l35 67c4 8 0 13-7 12l-76 2C3 92 0 87 6 79l35-68c2-4 5-6 9-5Z" fill="url(#g-chip)" stroke="#D9590F" stroke-width="2"/>
+      <g fill="#C3190F" stroke="none"><circle cx="47" cy="30" r="2.6"/><circle cx="38" cy="52" r="2.2"/><circle cx="56" cy="50" r="3"/><circle cx="70" cy="72" r="2.4"/><circle cx="50" cy="74" r="2"/><circle cx="26" cy="78" r="2.2"/><circle cx="62" cy="34" r="1.8"/></g>
+    </symbol>
+    <symbol id="a-chili-slice" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="44" fill="#E3262B" stroke="#28130F" stroke-width="5"/>
+      <circle cx="50" cy="50" r="28" fill="#FF6A4D" stroke="none"/>
+      <path d="M50 26v48M29 38l42 24M29 62l42-24" stroke="#E3262B" stroke-width="5" stroke-linecap="round"/>
+      <g fill="#FFF3D8" stroke="none"><circle cx="41" cy="34" r="3.6"/><circle cx="59" cy="34" r="3.6"/><circle cx="31" cy="50" r="3.6"/><circle cx="69" cy="50" r="3.6"/><circle cx="41" cy="66" r="3.6"/><circle cx="59" cy="66" r="3.6"/></g>
+    </symbol>
+    <symbol id="a-sachet" viewBox="0 0 80 100">
+      <path d="M8 12l6.4-5 6.4 5 6.4-5 6.4 5 6.4-5 6.4 5 6.4-5 6.4 5 6.4-5 6.4 5v76l-6.4 5-6.4-5-6.4 5-6.4-5-6.4 5-6.4-5-6.4 5-6.4-5-6.4 5-6.4-5Z" fill="#FFF9EA" stroke="#28130F" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M20 23h40" stroke="#D4161C" stroke-width="5" stroke-linecap="round"/>
+      <rect x="17" y="33" width="46" height="46" rx="8" fill="#F2851C" stroke="#28130F" stroke-width="3"/>
+      <g fill="#8D0907" stroke="none"><circle cx="29" cy="46" r="2.4"/><circle cx="45" cy="42" r="2"/><circle cx="53" cy="55" r="2.6"/><circle cx="35" cy="60" r="2"/><circle cx="46" cy="69" r="2.4"/><circle cx="27" cy="71" r="1.8"/></g>
+      <g fill="#FFD43B" stroke="none"><circle cx="38" cy="50" r="2"/><circle cx="55" cy="44" r="1.6"/><circle cx="28" cy="57" r="1.6"/><circle cx="52" cy="66" r="1.8"/></g>
+    </symbol>
+
+    <!-- ===== Illustration kit for the "moments" scenes =====
+         Every person is built from the same parts, so all five scenes share one drawing style:
+         thick dark outline, flat colour, big friendly heads. Colours come from CSS variables set on the
+         character group: --skin, --hair, --top (clothes), --cap (cap / hijab). -->
+    <linearGradient id="kg-g-sunset" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE9A8"/><stop offset=".55" stop-color="#F2851C"/><stop offset="1" stop-color="#BF1118"/>
+    </linearGradient>
+    <linearGradient id="kg-g-screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF3D8"/><stop offset="1" stop-color="#F2851C"/>
+    </linearGradient>
+    <linearGradient id="kg-g-video" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD43B"/><stop offset=".5" stop-color="#F2851C"/><stop offset="1" stop-color="#BF1118"/>
+    </linearGradient>
+    <linearGradient id="kg-g-lamp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD43B" stop-opacity=".55"/><stop offset="1" stop-color="#FFD43B" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="kg-g-glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFD43B" stop-opacity=".55"/><stop offset="1" stop-color="#FFD43B" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- head with ears; origin is the middle of the face -->
+    <g id="kg-head">
+      <circle cx="-34" cy="5" r="7.5" style="fill:var(--skin)" stroke="#28130F" stroke-width="3.5"/>
+      <circle cx="34" cy="5" r="7.5" style="fill:var(--skin)" stroke="#28130F" stroke-width="3.5"/>
+      <circle r="34" style="fill:var(--skin)" stroke="#28130F" stroke-width="3.5"/>
+    </g>
+    <!-- shoulders and neck, drawn from the middle of the face downwards -->
+    <g id="kg-torso">
+      <rect x="-9" y="24" width="18" height="30" rx="6" style="fill:var(--skin)" stroke="#28130F" stroke-width="3.5"/>
+      <path d="M-56 140C-56 82-38 52 0 52C38 52 56 82 56 140Z" style="fill:var(--top)" stroke="#28130F" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M-15 52C-9 66 9 66 15 52" fill="none" stroke="#28130F" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <!-- hair and head-wear -->
+    <path id="kg-hair-short" d="M-36 -2C-41 -41-12 -53 6 -51C29 -51 43 -32 36 -2C32 -17 18 -24 2 -24C-14 -24-29 -17-36 -2Z" style="fill:var(--hair)" stroke="#28130F" stroke-width="3.5" stroke-linejoin="round"/>
+    <path id="kg-hair-bob" d="M-39 12C-48-40-14-56 4-54C30-54 48-30 39 12C39 25 34 31 27 33C30 18 26-8 19-17C7-24-9-24-19-17C-26-8-30 18-27 33C-34 31-39 25-39 12Z" style="fill:var(--hair)" stroke="#28130F" stroke-width="3.5" stroke-linejoin="round"/>
+    <g id="kg-hair-messy" style="fill:var(--hair)" stroke="#28130F" stroke-width="3.5" stroke-linejoin="round">
+      <path d="M-37 0C-45-30-30-50-8-52C-2-60 14-58 18-50C38-48 46-26 37 0C32-14 20-22 4-22C-12-22-28-14-37 0Z"/>
+      <path d="M-6-50C-4-62 6-66 12-58" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="kg-cap">
+      <path d="M-37-4C-40-43-10-54 4-52C30-52 42-34 37-4Z" style="fill:var(--cap)" stroke="#28130F" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M-40-6C-22 4 22 4 40-6C38-14 20-16 0-16C-20-16-38-14-40-6Z" style="fill:var(--cap)" stroke="#28130F" stroke-width="3.5" stroke-linejoin="round"/>
+      <circle cy="-52" r="3.5" fill="#28130F"/>
+    </g>
+    <!-- hijab: a wrap with an opening for the face (even-odd fill leaves the face visible) -->
+    <path id="kg-hijab" fill-rule="evenodd" d="M-47 14C-52-36-25-58 0-58C26-58 52-36 47 14C47 42 42 62 34 70L-34 70C-42 62-47 42-47 14ZM-26 8C-26-19-14-31 0-31C14-31 26-19 26 8C26 28 14 40 0 40C-14 40-26 28-26 8Z" style="fill:var(--cap)" stroke="#28130F" stroke-width="3.5" stroke-linejoin="round"/>
+
+    <!-- faces: eyes -->
+    <g id="kg-eyes-dot" fill="#28130F"><ellipse cx="-12" cy="2" rx="3.8" ry="5.2"/><ellipse cx="12" cy="2" rx="3.8" ry="5.2"/></g>
+    <g id="kg-eyes-joy" fill="none" stroke="#28130F" stroke-width="3.8" stroke-linecap="round"><path d="M-19 4q7-10 14 0"/><path d="M5 4q7-10 14 0"/></g>
+    <g id="kg-eyes-side" stroke="#28130F" stroke-width="3">
+      <ellipse cx="-12" cy="2" rx="7" ry="7.5" fill="#fff"/><ellipse cx="12" cy="2" rx="7" ry="7.5" fill="#fff"/>
+      <circle cx="-9" cy="3" r="3.6" fill="#28130F" stroke="none"/><circle cx="15" cy="3" r="3.6" fill="#28130F" stroke="none"/>
+    </g>
+    <g id="kg-eyes-wow" stroke="#28130F" stroke-width="3">
+      <ellipse cx="-12" cy="0" rx="7.5" ry="8.5" fill="#fff"/><ellipse cx="12" cy="0" rx="7.5" ry="8.5" fill="#fff"/>
+      <circle cx="-12" cy="1" r="4" fill="#28130F" stroke="none"/><circle cx="12" cy="1" r="4" fill="#28130F" stroke="none"/>
+    </g>
+    <!-- faces: mouths and cheeks -->
+    <path id="kg-mouth-smile" d="M-10 16q10 11 20 0" fill="none" stroke="#28130F" stroke-width="3.8" stroke-linecap="round"/>
+    <g id="kg-mouth-laugh" stroke="#28130F" stroke-width="3.5" stroke-linejoin="round">
+      <path d="M-14 12Q0 36 14 12Z" fill="#8D0907"/><path d="M-7 21Q0 29 7 21Q0 17-7 21Z" fill="#FF7A6B" stroke="none"/>
+    </g>
+    <ellipse id="kg-mouth-o" cx="0" cy="19" rx="5.5" ry="7" fill="#8D0907" stroke="#28130F" stroke-width="3.5"/>
+    <g id="kg-cheeks" fill="#FF7A6B" opacity=".55"><circle cx="-23" cy="13" r="6"/><circle cx="23" cy="13" r="6"/></g>
+    <g id="kg-glasses" fill="rgba(255,255,255,.28)" stroke="#28130F" stroke-width="3"><circle cx="-13" cy="3" r="11.5"/><circle cx="13" cy="3" r="11.5"/><path d="M-1.5 2.5h3" fill="none"/></g>
+    <g id="kg-headset">
+      <path d="M-40 4C-40-50 40-50 40 4" fill="none" stroke="#28130F" stroke-width="9" stroke-linecap="round"/>
+      <path d="M-40 4C-40-50 40-50 40 4" fill="none" stroke="#BF1118" stroke-width="4.5" stroke-linecap="round"/>
+      <rect x="-50" y="-12" width="19" height="34" rx="9" fill="#BF1118" stroke="#28130F" stroke-width="3.5"/>
+      <rect x="31" y="-12" width="19" height="34" rx="9" fill="#BF1118" stroke="#28130F" stroke-width="3.5"/>
+      <path d="M-44 20C-42 36-30 40-18 36" fill="none" stroke="#28130F" stroke-width="3.5" stroke-linecap="round"/>
+      <circle cx="-17" cy="36" r="4.5" fill="#FFD43B" stroke="#28130F" stroke-width="3"/>
+    </g>
+
+    <!-- small decorations -->
+    <path id="kg-star" d="M0-14C1.6-5 5 -1.6 14 0C5 1.6 1.6 5 0 14C-1.6 5-5 1.6-14 0C-5-1.6-1.6-5 0-14Z" fill="#FFD43B" stroke="#28130F" stroke-width="2.5" stroke-linejoin="round"/>
+    <path id="kg-heart" d="M0 12C-16 2-14-12-6-12C-2-12 0-9 0-7C0-9 2-12 6-12C14-12 16 2 0 12Z" fill="#D4161C" stroke="#28130F" stroke-width="2.5" stroke-linejoin="round"/>
+    <g id="kg-cup">
+      <path d="M-14-24H14L10 14Q10 20 4 20H-4Q-10 20-10 14Z" fill="#FFF3D8" stroke="#28130F" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M-12-14H12" stroke="#BF1118" stroke-width="7"/>
+      <path d="M4-24L10-46" stroke="#28130F" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+
+    <!-- The five "moments" as little stickers -->
+    <symbol id="a-moment-study" viewBox="0 0 72 72" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M8 22C8 18 11 16 15 16L35 19V57L15 54C11 54 8 52 8 48Z" fill="#FFF3D8" stroke="#28130F" stroke-width="3"/>
+      <path d="M64 22C64 18 61 16 57 16L37 19V57L57 54C61 54 64 52 64 48Z" fill="#fff" stroke="#28130F" stroke-width="3"/>
+      <path d="M15 27l14 2M15 35l14 2M15 43l14 2M57 27l-14 2M57 35l-14 2M57 43l-14 2" stroke="#28130F" stroke-width="2.4" opacity=".4"/>
+      <path d="M32 12h8v22l-4-4-4 4Z" fill="#D4161C" stroke="#28130F" stroke-width="2.6"/>
+    </symbol>
+    <symbol id="a-moment-game" viewBox="0 0 72 72" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M10 42C10 28 19 22 30 24H42C53 22 62 28 62 42C62 54 55 60 48 53L44 47H28L24 53C17 60 10 54 10 42Z" fill="#FFD43B" stroke="#28130F" stroke-width="3"/>
+      <path d="M21 36h11M26.500 30.500v11" stroke="#28130F" stroke-width="4"/>
+      <circle cx="47" cy="33" r="3.800" fill="#D4161C" stroke="#28130F" stroke-width="2"/><circle cx="53" cy="39" r="3.800" fill="#F2851C" stroke="#28130F" stroke-width="2"/>
+      <circle cx="41" cy="39" r="3.800" fill="#BF1118" stroke="#28130F" stroke-width="2"/><circle cx="47" cy="45" r="3.800" fill="#FFF3D8" stroke="#28130F" stroke-width="2"/>
+    </symbol>
+    <symbol id="a-moment-watch" viewBox="0 0 72 72" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="7" y="14" width="58" height="40" rx="9" fill="#D4161C" stroke="#28130F" stroke-width="3"/>
+      <rect x="13" y="20" width="46" height="28" rx="4" fill="#FFE9A8" stroke="#28130F" stroke-width="2.600"/>
+      <path d="M30 27l15 7-15 7Z" fill="#BF1118" stroke="#28130F" stroke-width="2.600"/>
+      <path d="M22 60h28" stroke="#28130F" stroke-width="3.600"/><path d="M30 54l-3 6M42 54l3 6" stroke="#28130F" stroke-width="3"/>
+    </symbol>
+    <symbol id="a-moment-friends" viewBox="0 0 72 72" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M34 66C34 54 40 47 48 47C56 47 63 54 63 66Z" fill="#D4161C" stroke="#28130F" stroke-width="3"/>
+      <circle cx="48" cy="32" r="13" fill="#B87A4B" stroke="#28130F" stroke-width="3"/>
+      <path d="M43 31q3-4 6 0M50 31q3-4 6 0M43 37q5 6 11 0" fill="none" stroke="#28130F" stroke-width="2.600"/>
+      <path d="M9 66C9 54 15 47 24 47C33 47 39 54 39 66Z" fill="#FFD43B" stroke="#28130F" stroke-width="3"/>
+      <circle cx="24" cy="31" r="13" fill="#F6C9A1" stroke="#28130F" stroke-width="3"/>
+      <path d="M18 30q3-4 6 0M25 30q3-4 6 0M19 36q5 6 11 0" fill="none" stroke="#28130F" stroke-width="2.600"/>
+      <path d="M11 24c3-9 17-12 25-4" fill="#28130F" stroke="#28130F" stroke-width="2.600"/>
+    </symbol>
+    <symbol id="a-moment-phone" viewBox="0 0 72 72" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="21" y="6" width="30" height="60" rx="8" fill="#FFF3D8" stroke="#28130F" stroke-width="3"/>
+      <rect x="26" y="14" width="20" height="44" rx="3.500" fill="url(#kg-g-video)" stroke="#28130F" stroke-width="2"/>
+      <path d="M32 31l9 5-9 5Z" fill="#fff" stroke="#28130F" stroke-width="2"/>
+      <path d="M31 10h10" stroke="#28130F" stroke-width="2.600"/>
+      <path d="M58 22c-4-6-10-2-6 4l6 6 6-6c4-6-2-10-6-4Z" fill="#D4161C" stroke="#28130F" stroke-width="2.200"/>
+    </symbol>
+    <!-- a pouch being shaken -->
+    <symbol id="a-shake" viewBox="0 0 72 72" stroke-linejoin="round" stroke-linecap="round">
+      <g transform="rotate(-12 36 38)"><path d="M23 14h26l3 5v33a5 5 0 0 1-5 5H25a5 5 0 0 1-5-5V19Z" fill="#D4161C" stroke="#28130F" stroke-width="3"/><path d="M20 21h32" stroke="#28130F" stroke-width="2.600"/><path d="M20 25h32" stroke="#FFD43B" stroke-width="3.600"/><circle cx="36" cy="40" r="6" fill="#FFD43B" stroke="#28130F" stroke-width="2.400"/></g>
+      <path d="M12 26c-5 8-5 16 0 24M5 30c-3 5-3 11 0 16M60 22c5 8 5 16 0 24M67 26c3 5 3 11 0 16" fill="none" stroke="#28130F" stroke-width="3.200"/>
+    </symbol>
+
+    <!-- Benefit illustrations -->
+    <symbol id="a-benefit-seasoning" viewBox="0 0 72 72">
+      <g transform="rotate(16 52 22)" stroke-linejoin="round"><rect x="40" y="6" width="24" height="32" rx="3" fill="#FFF9EA" stroke="#28130F" stroke-width="2.5"/><path d="M40 13h24" stroke="#28130F" stroke-width="2"/><rect x="46" y="19" width="12" height="10" rx="2" fill="#F2851C" stroke="none"/></g>
+      <path d="M15 37c4-11 31-12 37 0Z" fill="#F2851C" stroke="#28130F" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M7 37h58c0 15-11 25-29 25S7 52 7 37Z" fill="#D4161C" stroke="#28130F" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M15 45c2 5 6 9 11 11" stroke="#FF8D84" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M24 64h24" stroke="#28130F" stroke-width="3" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="a-benefit-ziplock" viewBox="0 0 72 72" stroke-linejoin="round">
+      <path d="M9 26c-3 7-3 15 0 22M63 22c3 7 3 15 0 22" stroke="#28130F" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M3 30c-1.5 4-1.5 8 0 12M69 26c1.5 4 1.5 8 0 12" stroke="#28130F" stroke-width="2.5" stroke-linecap="round" opacity=".5"/>
+      <g transform="rotate(-8 36 36)">
+        <path d="M18 20h36v38a6 6 0 0 1-6 6H24a6 6 0 0 1-6-6Z" fill="#FFD43B" stroke="#28130F" stroke-width="2.5"/>
+        <path d="M16 8h40v12H16Z" fill="#D4161C" stroke="#28130F" stroke-width="2.5"/>
+        <path d="M22 14h28" stroke="#FFF9EA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 5"/>
+        <path d="M25 30v20" stroke="#FFF2A8" stroke-width="4" stroke-linecap="round"/>
+      </g>
+    </symbol>
+    <symbol id="a-benefit-chips" viewBox="0 0 72 72" stroke-linejoin="round">
+      <path d="M8 26c2-9 12-14 20-9 4-5 11-4 13 2 3 7-2 17-10 21-9 5-20 0-23-8-1-2-1-4 0-6Z" fill="#FFC629" stroke="#28130F" stroke-width="2.5"/>
+      <path d="M36 44c0-8 8-14 16-11 6-3 13 2 13 9 0 9-7 17-16 18-8 1-13-7-13-16Z" fill="#F2851C" stroke="#28130F" stroke-width="2.5"/>
+      <g fill="#C3190F" stroke="none"><circle cx="18" cy="26" r="1.8"/><circle cx="27" cy="31" r="1.8"/><circle cx="22" cy="36" r="1.5"/><circle cx="33" cy="24" r="1.5"/><circle cx="46" cy="44" r="1.8"/><circle cx="55" cy="48" r="1.8"/><circle cx="50" cy="54" r="1.5"/><circle cx="58" cy="40" r="1.5"/></g>
+    </symbol>
+    <symbol id="a-benefit-moments" viewBox="0 0 72 72" stroke-linejoin="round">
+      <path d="M20 24h32c8 0 14 7 15 16l2 12c1 6-5 10-10 6l-8-8H21l-8 8c-5 4-11 0-10-6l2-12c1-9 7-16 15-16Z" fill="#FFD43B" stroke="#28130F" stroke-width="2.5"/>
+      <path d="M22 33v10M17 38h10" stroke="#28130F" stroke-width="3.2" stroke-linecap="round"/>
+      <circle cx="47" cy="35" r="3.4" fill="#D4161C" stroke="#28130F" stroke-width="2"/>
+      <circle cx="55" cy="42" r="3.4" fill="#F2851C" stroke="#28130F" stroke-width="2"/>
+      <path d="M30 14l3 5M36 11v6M42 14l-3 5" stroke="#28130F" stroke-width="2.5" stroke-linecap="round"/>
+    </symbol>
+
+    <!-- Shop icons (added in V4) -->
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 11.2A2 2 0 0 1 15.8 21H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-12M9 7V4h6v3"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 6h11v10H3zM14 9h4l3 3v4h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2.5 20h19z"/><path d="M12 10v4.5M12 17.4v.1"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.5a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2-2.4 3.6M12 17.4v.1"/></symbol>
+    <symbol id="i-qr" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1"/><path d="M14 14h3v3h-3zM20.5 14v3M17 20.5h3.5"/></symbol>
+    <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 9.5 12 4l9 5.5M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 3 3 5-6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8 7.5 9.5 4.4-1.5 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3L15.5 10"/></symbol>
+    <symbol id="i-package" viewBox="0 0 24 24"><path d="m12 3 8.5 4.5v9L12 21l-8.5-4.5v-9z"/><path d="m3.5 7.5 8.5 4.5 8.5-4.5M12 12v9"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.7.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88zm8.41-18.3A11.8 11.8 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.17-3.48-8.41z"/></symbol>
+  </defs>
+</svg>

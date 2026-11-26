@@ -1,0 +1,74 @@
+<!-- ============ FOOTER ============ -->
+<footer class="footer on-dark" id="kontak">
+  <div class="footer__drip" aria-hidden="true"></div>
+  <div class="container footer__grid footer__grid--shop">
+    <div class="footer__brand">
+      <a class="brand brand--footer" href="{{nav_base}}#beranda" aria-label="{{store_name}}, kembali ke beranda">
+        <img class="brand__logo" src="/assets/img/logo.webp" alt="{{store_name}}" width="640" height="356" loading="lazy" decoding="async">
+      </a>
+      <p class="footer__tagline">Goyang Keripiknya,<br><span class="accent">Nampol Rasanya!</span></p>
+      <a class="btn btn--wa btn--sm" href="{{wa_link}}" target="_blank" rel="noopener noreferrer"><svg class="icon icon--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg> WhatsApp resmi<span class="sr-only"> (buka di tab baru)</span></a>
+      <p class="footer__wa-number">{{wa_number}}</p>
+    </div>
+
+    <nav class="footer__col" aria-labelledby="footer-menu">
+      <h2 id="footer-menu">Menu</h2>
+      <ul>
+        <li><a href="{{nav_base}}#beranda">Beranda</a></li>
+        <li><a href="{{nav_base}}#produk">Produk</a></li>
+        <li><a href="{{nav_base}}#bundling">Bundling</a></li>
+        <li><a href="{{nav_base}}#tentang">Tentang Kami</a></li>
+        <li><a href="{{nav_base}}#cara-goyang">Cara Goyang</a></li>
+        <li><a href="{{nav_base}}#review">Review</a></li>
+        <li><a href="/faq/">FAQ</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer__col" aria-labelledby="footer-products">
+      <h2 id="footer-products">Produk</h2>
+      <ul>
+        <li><a href="{{nav_base}}#produk-pedas">Pedas Nampol</a></li>
+        <li><a href="{{nav_base}}#produk-manis">Manis Ngegas</a></li>
+        <li><a href="{{nav_base}}#bundling">Bundle 2 · Mixed Duo</a></li>
+        <li><a href="{{nav_base}}#bundling">Bundle 3 · Trio</a></li>
+        <li><a href="{{nav_base}}#bundling">Bundle 5 · Family Pack</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer__col" aria-labelledby="footer-help">
+      <h2 id="footer-help">Bantuan</h2>
+      <ul>
+        <li><a href="/pesanan/">Cek Pesanan</a></li>
+        <li><a href="/faq/">Pertanyaan umum</a></li>
+        <li><a href="/kebijakan/pengiriman">Kebijakan Pengiriman</a></li>
+        <li><a href="/kebijakan/pengembalian">Pengembalian &amp; Refund</a></li>
+        <li><a href="/kebijakan/syarat-ketentuan">Syarat &amp; Ketentuan</a></li>
+        <li><a href="/kebijakan/privasi">Kebijakan Privasi</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer__col" aria-labelledby="footer-shop">
+      <h2 id="footer-shop">Belanja &amp; Sosial</h2>
+      <ul>
+        <li><a href="{{shopee_url}}" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-shopee"/></svg> Shopee<span class="sr-only"> (buka di tab baru)</span></a></li>
+        <li><a href="{{tiktokshop_url}}" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-tiktok-shop"/></svg> TikTok Shop<span class="sr-only"> (buka di tab baru)</span></a></li>
+        <li><a href="{{instagram_url}}" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg> Instagram<span class="sr-only"> (buka di tab baru)</span></a></li>
+        <li><a href="{{tiktok_url}}" target="_blank" rel="noopener noreferrer"><svg class="icon icon--fill" aria-hidden="true"><use href="#i-tiktok"/></svg> TikTok<span class="sr-only"> (buka di tab baru)</span></a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="container footer__info">
+    <div class="footer__contact">
+      <h2>Kontak</h2>
+      <p>Customer service resmi lewat WhatsApp: <a href="{{wa_link}}" target="_blank" rel="noopener noreferrer">{{wa_number}}<span class="sr-only"> (buka di tab baru)</span></a></p>
+      {{{footer_business}}}
+      {{{footer_certifications}}}
+    </div>
+    <div class="footer__trust">
+      {{{footer_payments}}}
+      <p class="footer__secure"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-lock"/></svg> Pembayaran diproses lewat penyedia pembayaran berlisensi. Kami tidak menyimpan data kartu atau PIN Anda.</p>
+    </div>
+  </div>
+  <p class="footer__legal">© {{year}} {{store_name}}. All rights reserved.</p>
+</footer>

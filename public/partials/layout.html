@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{title}} | {{store_name}}</title>
+<meta name="description" content="{{description}}">
+<meta name="theme-color" content="#8D0907">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{store_name}}">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="{{title}} | {{store_name}}">
+<meta property="og:description" content="{{description}}">
+<!--#include head-common-->
+<link rel="stylesheet" href="/assets/css/pages.css">
+</head>
+<body class="page {{{page_class}}}" data-shop="{{shop_state}}">
+<a class="skip-link" href="#konten">Lewati ke konten</a>
+{{{demo_banner}}}
+<!--#include sprite-->
+<!--#include header-->
+
+<main id="konten" class="page__main">
+  <div class="container page__wrap">
+    {{{draft_banner}}}
+    {{{content}}}
+  </div>
+</main>
+
+<!--#include footer-->
+<!--#include shop-ui-->
+<!--#include scripts-->
+</body>
+</html>

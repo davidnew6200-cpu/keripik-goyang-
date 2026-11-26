@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Checkout | {{store_name}}</title>
+<meta name="description" content="Selesaikan pesanan Keripik Goyang: isi data pengiriman, pilih pengiriman dan metode pembayaran.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#8D0907">
+<!--#include head-common-->
+<link rel="stylesheet" href="/assets/css/pages.css">
+</head>
+<body class="page page--checkout" data-shop="{{shop_state}}">
+<a class="skip-link" href="#konten">Lewati ke konten</a>
+{{{demo_banner}}}
+<!--#include sprite-->
+<!--#include header-->
+
+<main id="konten" class="page__main">
+  <div class="container page__wrap page__wrap--wide">
+    <ol class="crumbs" aria-label="Langkah pemesanan">
+      <li>Keranjang</li>
+      <li aria-current="step">Data &amp; pembayaran</li>
+      <li>Selesai</li>
+    </ol>
+    <h1 class="page-title">Checkout</h1>
+    <p class="page-lead" data-shop-open>Isi data pengiriman, pilih pengiriman dan pembayaran. Total yang harus dibayar terlihat jelas sebelum kamu membuat pesanan.</p>
+
+    <noscript>
+      <p class="alert alert--warn noscript-note">Checkout membutuhkan JavaScript. Aktifkan JavaScript di browser Anda, atau pesan lewat <a href="{{shopee_url}}" target="_blank" rel="noopener noreferrer">Shopee</a> atau <a href="{{tiktokshop_url}}" target="_blank" rel="noopener noreferrer">TikTok Shop</a>.</p>
+    </noscript>
+
+    <!-- Shown by the server while direct ordering is closed -->
+    <div class="panel co-empty" data-shop-closed>
+      <svg class="icon icon--xl" aria-hidden="true"><use href="#i-lock"/></svg>
+      <h2 class="panel__title">Pemesanan langsung belum dibuka</h2>
+      <p>Untuk sementara, kamu bisa membeli lewat Shopee atau TikTok Shop, atau bertanya lewat WhatsApp resmi kami.</p>
+      <div class="inline-actions">
+        <a class="btn btn--shopee" href="{{shopee_url}}" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-shopee"/></svg> Beli di Shopee<span class="sr-only"> (buka di tab baru)</span></a>
+        <a class="btn btn--tiktok" href="{{tiktokshop_url}}" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-tiktok-shop"/></svg> Beli di TikTok Shop<span class="sr-only"> (buka di tab baru)</span></a>
+        <a class="btn btn--wa" href="{{wa_link}}" target="_blank" rel="noopener noreferrer"><svg class="icon icon--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg> WhatsApp resmi<span class="sr-only"> (buka di tab baru)</span></a>
+      </div>
+    </div>
+
+    <div id="checkout" data-checkout data-shop-open><p class="cart-note">Memuat checkout...</p></div>
+  </div>
+</main>
+
+<!--#include footer-->
+<!--#include shop-ui-->
+<!--#include scripts-->
+<script src="/assets/js/checkout.js" defer></script>
+</body>
+</html>

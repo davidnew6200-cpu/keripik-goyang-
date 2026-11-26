@@ -1,0 +1,66 @@
+<!-- ============ HEADER ============ -->
+<header class="site-header" data-header data-scrolled="false">
+  <div class="site-header__bar">
+    <a class="brand" href="{{nav_base}}#beranda" aria-label="{{store_name}}, ke beranda">
+      <img class="brand__logo" src="/assets/img/logo.webp" alt="{{store_name}}" width="640" height="356">
+    </a>
+
+    <nav class="nav" aria-label="Navigasi utama" data-nav>
+      <ul class="nav__list">
+        <li><a class="nav__link" href="{{nav_base}}#beranda" data-nav-link>Beranda</a></li>
+        <li><a class="nav__link" href="{{nav_base}}#produk" data-nav-link>Produk</a></li>
+        <li><a class="nav__link" href="{{nav_base}}#bundling" data-nav-link>Bundling</a></li>
+        <li><a class="nav__link" href="{{nav_base}}#tentang" data-nav-link>Tentang Kami</a></li>
+        <li><a class="nav__link" href="{{nav_base}}#cara-goyang" data-nav-link>Cara Goyang</a></li>
+        <li><a class="nav__link" href="{{nav_base}}#review" data-nav-link>Review</a></li>
+        <li><a class="nav__link" href="{{faq_href}}" data-nav-link>FAQ</a></li>
+        <li><a class="nav__link" href="#kontak" data-nav-link>Kontak</a></li>
+      </ul>
+      <span class="nav__indicator" aria-hidden="true" data-nav-indicator></span>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="cart-btn" type="button" aria-label="Buka keranjang belanja" aria-haspopup="dialog" data-cart-open>
+        <svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg>
+        <span class="cart-btn__count" data-cart-count aria-hidden="true" hidden>0</span>
+      </button>
+      <a class="btn btn--primary btn--sm site-header__cta" href="{{nav_base}}#beli">Beli Sekarang</a>
+      <button class="menu-toggle" type="button" aria-label="Buka menu" aria-haspopup="dialog" aria-expanded="false" aria-controls="drawer" data-drawer-open>
+        <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile drawer. `inert` keeps it out of reach until it is opened. -->
+  <div class="drawer" data-drawer-root data-open="false" inert>
+    <div class="drawer__backdrop" data-drawer-backdrop aria-hidden="true"></div>
+    <div class="drawer__panel" id="drawer" role="dialog" aria-modal="true" aria-label="Menu" data-drawer>
+      <div class="drawer__top">
+        <span class="eyebrow">Menu</span>
+        <button class="menu-toggle" type="button" aria-label="Tutup menu" data-drawer-close>
+          <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+      <nav aria-label="Navigasi mobile">
+        <ul class="drawer__list">
+          <li><a href="{{nav_base}}#beranda" data-drawer-link>Beranda</a></li>
+          <li><a href="{{nav_base}}#produk" data-drawer-link>Produk</a></li>
+          <li><a href="{{nav_base}}#bundling" data-drawer-link>Bundling</a></li>
+          <li><a href="{{nav_base}}#tentang" data-drawer-link>Tentang Kami</a></li>
+          <li><a href="{{nav_base}}#cara-goyang" data-drawer-link>Cara Goyang</a></li>
+          <li><a href="{{nav_base}}#review" data-drawer-link>Review</a></li>
+          <li><a href="{{faq_href}}" data-drawer-link>FAQ</a></li>
+          <li><a href="/pesanan/" data-drawer-link>Cek Pesanan</a></li>
+          <li><a href="#kontak" data-drawer-link>Kontak</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--primary btn--lg btn--block" href="{{nav_base}}#beli" data-drawer-link>Beli Sekarang</a>
+      <ul class="drawer__social">
+        <li><a href="{{shopee_url}}" target="_blank" rel="noopener noreferrer" aria-label="Shopee Keripik Goyang (buka di tab baru)"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-shopee"/></svg></a></li>
+        <li><a href="{{tiktokshop_url}}" target="_blank" rel="noopener noreferrer" aria-label="TikTok Shop Keripik Goyang (buka di tab baru)"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-tiktok-shop"/></svg></a></li>
+        <li><a href="{{instagram_url}}" target="_blank" rel="noopener noreferrer" aria-label="Instagram Keripik Goyang (buka di tab baru)"><svg class="icon icon--lg" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+        <li><a href="{{tiktok_url}}" target="_blank" rel="noopener noreferrer" aria-label="TikTok Keripik Goyang (buka di tab baru)"><svg class="icon icon--lg icon--fill" aria-hidden="true"><use href="#i-tiktok"/></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,23 @@
+# Shop data: the database, uploaded payment proofs and backups. Never commit them.
+data/
+backups/
+*.db
+*.db-shm
+*.db-wal
+
+# Secrets live in environment variables or a local .env file, never in Git.
+.env
+.env.*
+!.env.example
+
+# Generated or installed files
+node_modules/
+vercel-public/
+.vercel/
+*.log
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

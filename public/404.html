@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Halaman tidak ditemukan | {{store_name}}</title>
+<meta name="description" content="Halaman yang kamu cari tidak ditemukan.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#8D0907">
+<!--#include head-common-->
+<link rel="stylesheet" href="/assets/css/pages.css">
+</head>
+<body class="page page--error" data-shop="{{shop_state}}">
+<a class="skip-link" href="#konten">Lewati ke konten</a>
+{{{demo_banner}}}
+<!--#include sprite-->
+<!--#include header-->
+
+<main id="konten" class="page__main">
+  <div class="container page__wrap">
+    <p class="eyebrow">Error 404</p>
+    <h1 class="page-title">Halaman tidak ditemukan</h1>
+    <p class="page-lead">Alamat yang kamu buka tidak ada atau sudah dipindahkan. Mungkin tautannya salah ketik.</p>
+    <div class="inline-actions">
+      <a class="btn btn--primary" href="/">Ke beranda</a>
+      <a class="btn btn--dark" href="/#produk">Lihat produk</a>
+      <a class="btn btn--ghost-dark" href="/pesanan/">Cek pesanan</a>
+    </div>
+    <div class="help-card">
+      <div><p>Merasa ini kesalahan di website?</p><small>Beri tahu kami lewat WhatsApp resmi, pesannya sudah terisi.</small></div>
+      <a class="btn btn--wa" href="{{wa_website_link}}" target="_blank" rel="noopener noreferrer"><svg class="icon icon--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg> Laporkan lewat WhatsApp<span class="sr-only"> (buka di tab baru)</span></a>
+    </div>
+  </div>
+</main>
+
+<!--#include footer-->
+<!--#include shop-ui-->
+<!--#include scripts-->
+</body>
+</html>
